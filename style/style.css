@@ -1,31 +1,56 @@
 /* Hide Streamlit Branding */
-#MainMenu {visibility: hidden;}
-footer {visibility: hidden;}
-header {visibility: hidden;}
+#MainMenu {
+    visibility: hidden;
+}
+footer {
+    visibility: hidden;
+}
+header {
+    visibility: hidden;
+}
 
-/* Hide first column of streamlit Table (index numbering) */
-table td:nth-child(1) {display: none}
-table th:nth-child(1) {display: none}
+/* Container width for modern Streamlit (>= 1.50) */
+.stMainBlockContainer,
+.block-container {
+    max-width: 1500px;
+}
 
 .container {
     display: flex;
+    align-items: center;
 }
+
 .logo-text {
-    font-weight:700 !important;
-}
-/*
-.logo-img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+    font-weight: 700 !important;
 }
 
-
-[data-testid="metric-container"] {
-    display: flex;
-    justify-content: center;
+/* Clean corporate table styling for full-height HTML overview tables (no internal scrollbars) */
+table.rv-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    font-size: 0.92rem;
+    background-color: #ffffff;
+    border: 1px solid #e0e4e8;
 }
-*/
-.reportview-container .main .block-container{
-    max-width: 1500px;
+
+table.rv-table thead tr {
+    background-color: #034ea2;
+    color: #ffffff;
+    text-align: left;
+}
+
+table.rv-table th,
+table.rv-table td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e6e9ef;
+    text-align: left;
+}
+
+table.rv-table tbody tr:nth-child(even) {
+    background-color: #f7f9fc;
+}
+
+table.rv-table tbody tr:hover {
+    background-color: #eef4fb;
 }

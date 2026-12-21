@@ -1,2 +1,9 @@
 .streamlit/secrets.toml
+cat << 'EOF' >> .gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
 .DS_Store
+*.xlsx
+EOF
